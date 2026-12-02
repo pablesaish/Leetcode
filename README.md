@@ -58,6 +58,7 @@
 | [0018-4sum](https://github.com/pablesaish/Leetcode/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/pablesaish/Leetcode/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/pablesaish/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0125-valid-palindrome](https://github.com/pablesaish/Leetcode/tree/master/0125-valid-palindrome) |
 | [0287-find-the-duplicate-number](https://github.com/pablesaish/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/pablesaish/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/pablesaish/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -152,6 +153,7 @@
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/pablesaish/Leetcode/tree/master/0125-valid-palindrome) |
 | [3248-snake-in-matrix](https://github.com/pablesaish/Leetcode/tree/master/3248-snake-in-matrix) |
 ## Number Theory
 |  |
