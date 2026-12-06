@@ -156,6 +156,7 @@
 | ------- |
 | [0125-valid-palindrome](https://github.com/pablesaish/Leetcode/tree/master/0125-valid-palindrome) |
 | [0657-robot-return-to-origin](https://github.com/pablesaish/Leetcode/tree/master/0657-robot-return-to-origin) |
+| [2833-furthest-point-from-origin](https://github.com/pablesaish/Leetcode/tree/master/2833-furthest-point-from-origin) |
 | [3248-snake-in-matrix](https://github.com/pablesaish/Leetcode/tree/master/3248-snake-in-matrix) |
 ## Number Theory
 |  |
@@ -174,4 +175,8 @@
 | [1661-average-time-of-process-per-machine](https://github.com/pablesaish/Leetcode/tree/master/1661-average-time-of-process-per-machine) |
 | [1683-invalid-tweets](https://github.com/pablesaish/Leetcode/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/pablesaish/Leetcode/tree/master/1757-recyclable-and-low-fat-products) |
+## Counting
+|  |
+| ------- |
+| [2833-furthest-point-from-origin](https://github.com/pablesaish/Leetcode/tree/master/2833-furthest-point-from-origin) |
 <!---LeetCode Topics End-->
