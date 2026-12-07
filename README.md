@@ -45,6 +45,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/pablesaish/Leetcode/tree/master/0001-two-sum) |
+| [0205-isomorphic-strings](https://github.com/pablesaish/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/pablesaish/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/pablesaish/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/pablesaish/Leetcode/tree/master/0268-missing-number) |
@@ -156,6 +157,7 @@
 | ------- |
 | [0058-length-of-last-word](https://github.com/pablesaish/Leetcode/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/pablesaish/Leetcode/tree/master/0125-valid-palindrome) |
+| [0205-isomorphic-strings](https://github.com/pablesaish/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0657-robot-return-to-origin](https://github.com/pablesaish/Leetcode/tree/master/0657-robot-return-to-origin) |
 | [2833-furthest-point-from-origin](https://github.com/pablesaish/Leetcode/tree/master/2833-furthest-point-from-origin) |
 | [3248-snake-in-matrix](https://github.com/pablesaish/Leetcode/tree/master/3248-snake-in-matrix) |
