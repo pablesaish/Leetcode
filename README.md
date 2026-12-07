@@ -49,6 +49,7 @@
 | [0217-contains-duplicate](https://github.com/pablesaish/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/pablesaish/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/pablesaish/Leetcode/tree/master/0268-missing-number) |
+| [0290-word-pattern](https://github.com/pablesaish/Leetcode/tree/master/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/pablesaish/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/pablesaish/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1331-rank-transform-of-an-array](https://github.com/pablesaish/Leetcode/tree/master/1331-rank-transform-of-an-array) |
@@ -158,6 +159,7 @@
 | [0058-length-of-last-word](https://github.com/pablesaish/Leetcode/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/pablesaish/Leetcode/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/pablesaish/Leetcode/tree/master/0205-isomorphic-strings) |
+| [0290-word-pattern](https://github.com/pablesaish/Leetcode/tree/master/0290-word-pattern) |
 | [0657-robot-return-to-origin](https://github.com/pablesaish/Leetcode/tree/master/0657-robot-return-to-origin) |
 | [2833-furthest-point-from-origin](https://github.com/pablesaish/Leetcode/tree/master/2833-furthest-point-from-origin) |
 | [3248-snake-in-matrix](https://github.com/pablesaish/Leetcode/tree/master/3248-snake-in-matrix) |
